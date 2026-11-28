@@ -1,8 +1,8 @@
 """
-Arma el zip de entrega: ../sig-tec.zip (junto a la carpeta del proyecto).
+Arma el zip de entrega: ../Entrega_Final_Proyecto_3.zip (junto a la carpeta del proyecto).
 
 Incluye: fuentes (SQL, Python, Docker), plugin empaquetado (dist/sigtec.zip),
-informe, guion del video, documentación y figuras.
+documentación, guías y figuras. No incluye los documentos de trabajo del grupo (SOLO_LOCALES).
 No incluye: backups/ (pesados), .git/, __pycache__/, los zips viejos ni el .env
 (cada instalación genera su .env con claves aleatorias a partir de .env.example).
 
@@ -15,7 +15,7 @@ import zipfile
 
 from comun import RAIZ
 
-DESTINO = os.path.join(os.path.dirname(RAIZ), "sig-tec.zip")
+DESTINO = os.path.join(os.path.dirname(RAIZ), "Entrega_Final_Proyecto_3.zip")
 EXCLUIR_CARPETAS = {".git", "backups", "__pycache__", ".vscode", ".venv"}
 # Documentos de trabajo del grupo: se quedan en la computadora, no van en la entrega
 SOLO_LOCALES = {"docs/DECISIONES.md", "docs/GUION_VIDEO.md", "docs/CHECKLIST_ENUNCIADO.md",
@@ -23,7 +23,7 @@ SOLO_LOCALES = {"docs/DECISIONES.md", "docs/GUION_VIDEO.md", "docs/CHECKLIST_ENU
 
 
 def main():
-    """Genera el plugin y arma ../sig-tec.zip con todo lo que se entrega."""
+    """Genera el plugin y arma ../Entrega_Final_Proyecto_3.zip con todo lo que se entrega."""
     # El plugin empaquetado tiene que estar al día
     subprocess.run([sys.executable, os.path.join(RAIZ, "scripts", "empaquetar_plugin.py")], check=True,
                    capture_output=True)
