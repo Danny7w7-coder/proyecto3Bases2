@@ -404,6 +404,7 @@ sig-tec/
 
 | Documento | Contenido |
 |---|---|
+| [Video de demostración](https://youtu.be/f-66oSuoisA) | La arquitectura y el sistema funcionando, en 8 minutos y medio |
 | [docs/Documentacion_Proyecto3.pdf](docs/Documentacion_Proyecto3.pdf) | Documentación completa del proyecto (también en [Word](docs/Documentacion_Proyecto3.docx)) |
 | [docs/INSTALAR_PLUGIN.md](docs/INSTALAR_PLUGIN.md) | Instalación y prueba del plugin de QGIS |
 | [docs/TRANSACCIONES.md](docs/TRANSACCIONES.md) | Replicación en dos niveles y transacciones distribuidas |
